@@ -1,0 +1,25 @@
+{
+    "fullName": "Tom Seaver",
+    "position": "pitcher",
+    "primaryTeam": "New York Mets",
+    "jerseyNumber": 41,
+    "birthDate": "1944-11-17",
+    "throws": "right-handed",
+    "hallOfFameYear": 1992,
+    "careerStats": {
+        "wins": 311,
+        "losses": 205,
+        "era": 2.86,
+        "strikeouts": 3640
+    },
+    "teams": [
+        "Mets",
+        "Reds",
+        "White Sox",
+        "Red Sox"
+    ],
+    "awards": [
+        "1969 World Series",
+        "Cy Young Award three times (1969, 1973, 1975)"
+    ]
+}
