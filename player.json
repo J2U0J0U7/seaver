@@ -1,4 +1,6 @@
 {
+      "players":[
+        {
     "fullName": "Tom Seaver",
     "position": "pitcher",
     "primaryTeam": "New York Mets",
@@ -22,4 +24,56 @@
         "1969 World Series",
         "Cy Young Award three times (1969, 1973, 1975)"
     ]
+},
+{
+    "fullName": "Willie Mays",
+    "position": "center fielder",
+    "primaryTeam": "San Francisco Giants",
+    "jerseyNumber": 24,
+    "birthDate": "1931-05-06",
+    "throws": "right-handed",
+    "hallOfFameYear": 1979,
+    "careerStats": {
+        "homeRuns": 660,
+        "hits": 3293,
+        "battingAverage": 0.301,
+        "runsBattedIn": 1909
+    },
+    "teams": [
+        "Giants",
+        "Mets"
+    ],
+    "awards": [
+        "24-time All-Star",
+        "2x NL MVP (1954, 1965)",
+        "12 Gold Gloves",
+        "1954 World Series Champion"
+    ]
+},
+{
+    "fullName": "Hank Aaron",
+    "position": "right fielder",
+    "primaryTeam": "Atlanta/Milwuakee Braves",
+    "jerseyNumber": 44,
+    "birthDate": "1934-02-05",
+    "throws": "right-handed",
+    "hallOfFameYear": 1982,
+    "careerStats": {
+        "homeRuns": 755,
+        "hits": 3771,
+        "battingAverage": 0.305,
+        "runsBattedIn": 2297
+    },
+    "teams": [
+        "Braves",
+        "Milwaukee Brewers"
+    ],
+    "awards": [
+        "25-time All-Star",
+        "1957 NL MVP",
+        "3 Gold Gloves",
+        "1957 World Series Champion"
+    ]
 }
+        ]
+    }
